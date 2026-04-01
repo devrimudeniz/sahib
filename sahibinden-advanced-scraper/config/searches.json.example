@@ -1,0 +1,26 @@
+{
+  "searches": [
+    {
+      "name": "Clio 2016-2018 Dizel Manuel",
+      "query": "Renault Clio",
+      "filters": {
+        "year_min": "2016",
+        "year_max": "2018",
+        "engine": "1.5",
+        "transmission": "Manuel"
+      },
+      "max_pages": 10
+    },
+    {
+      "name": "Focus 2015-2020 Otomatik",
+      "query": "Ford Focus",
+      "filters": {
+        "year_min": "2015",
+        "year_max": "2020",
+        "engine": "1.6",
+        "transmission": "Otomatik"
+      },
+      "max_pages": 5
+    }
+  ]
+}
